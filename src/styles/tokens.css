@@ -1,0 +1,95 @@
+:root {
+  
+  --color-charcoal: #17191c;
+  --color-near-black: #101214;
+  --color-graphite: #262a2e;
+  --color-warm-white: #faf8f4;
+  --color-porcelain: #ffffff;
+  --color-warm-stone: #e9e3da;
+  --color-pale-sand: #f3eee7;
+
+  
+  --color-orange: #f47721;
+  --color-orange-deep: #c95712;
+  --color-amber: #ff9a45;
+  --color-peach: #ffd2ae;
+
+  
+  --color-text: #2a2825;
+  --color-text-muted: #77736e;
+  --color-text-on-dark: #f5f2ed;
+  --color-text-muted-on-dark: #a8a39c;
+
+  
+  --color-border: #e8e1d8;
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+  --color-success: #287a52;
+  --color-error: #b42318;
+
+  
+  --bg-page: var(--color-warm-white);
+  --bg-section-alt: var(--color-pale-sand);
+  --bg-dark: var(--color-charcoal);
+  --bg-darker: var(--color-near-black);
+  --accent: var(--color-orange);
+  --accent-hover: var(--color-orange-deep);
+  --accent-soft: var(--color-peach);
+
+  
+  --font-heading: 'Manrope', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.82rem + 0.25vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.5rem + 1.5vw, 2.5rem);
+  --text-4xl: clamp(2.25rem, 1.8rem + 2vw, 3.25rem);
+  --text-5xl: clamp(2.75rem, 2.1rem + 2.8vw, 4rem);
+
+  
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  
+  --container: 72rem;
+  --container-narrow: 42rem;
+  --header-h: 4.25rem;
+  --dock-h: 4.5rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-full: 9999px;
+
+  
+  --shadow-sm: 0 2px 8px rgba(32, 24, 16, 0.06);
+  --shadow-md: 0 8px 24px rgba(32, 24, 16, 0.1);
+  --shadow-lg: 0 16px 48px rgba(32, 24, 16, 0.14);
+  --shadow-dock: 0 8px 32px rgba(16, 12, 8, 0.18), 0 2px 8px rgba(16, 12, 8, 0.08);
+
+  
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.28s;
+
+  
+  --glass-bg: rgba(255, 255, 255, 0.66);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-dark-bg: rgba(20, 22, 24, 0.72);
+  --glass-dark-border: rgba(255, 255, 255, 0.16);
+  --glass-orange-bg: rgba(244, 119, 33, 0.18);
+  --glass-orange-border: rgba(255, 255, 255, 0.38);
+}

@@ -1,0 +1,82 @@
+TILING WEBSITE — PROJECT TRACKING LOG
+Project root: C:\tiling
+Master specification: build.txt
+Last updated: 11 November 2026
+
+PLANNING COMPLETED
+[✓] Tiling website requirements collected.
+[✓] Main service/content reference: https://www.a1tilingltd.co.uk/
+[✓] Glass, SVG and mobile dock reference: https://anuaseyorifootballclub.netlify.app/
+[✓] Excellent Builders ZIP inspected for SVG icon, glass styling, navigation and mobile dock ideas.
+[✓] Visual direction: premium orange, charcoal, warm white and glassmorphism.
+[✓] UK English and UK tiling terminology.
+[✓] Owner will add photographs later; use attractive colour placeholders until then.
+[✓] All icons must be SVG, including navigation and mobile dock.
+[✓] Mobile dock order: Get a Quote | Email | Home | Tiling Services | WhatsApp.
+[✓] Home must be the third, centre item.
+[✓] Full footer and mobile dock are both required.
+[✓] Frontend-only React + TypeScript + Vite.
+[✓] No backend, Express, API, database or PostgreSQL.
+[✓] Owner installs packages. Coding AI must not run package installation commands or modify node_modules.
+[✓] Do not invent company identity, contact details, service areas, social links, credentials, reviews or project claims.
+[✓] Master build.txt prepared.
+
+IMPLEMENTATION — COMPLETED
+[✓] Read the complete build.txt before coding.
+[✓] Inspect the existing C:\tiling project and package.json.
+[✓] Preserve existing project setup and lockfile.
+[✓] Do not install packages or create/modify node_modules.
+[✓] Create central editable site configuration (src/data/siteConfig.ts).
+[✓] Implement orange, charcoal and warm-white design tokens (src/styles/tokens.css).
+[✓] Implement premium glassmorphism with fallback styles.
+[✓] Implement shared inline SVG icon components (src/components/ui/Icons.tsx).
+[✓] Implement responsive header and SVG navigation icons.
+[✓] Implement accessible services dropdown and mobile menu.
+[✓] Implement the five-item mobile glass dock in the exact order: Quote | Email | Home | Services | WhatsApp.
+[✓] Verify Home is the centre (third) item with emphasised treatment.
+[✓] Implement every route listed in build.txt.
+[✓] Implement Home, About and Tiling Services overview pages.
+[✓] Implement all required service detail pages with distinct content.
+[✓] Implement Projects/gallery with editable data and colour placeholders.
+[✓] Implement Process page.
+[✓] Implement FAQ page and accessible accordions.
+[✓] Implement Contact / Get a Quote page and form.
+[✓] Ensure the form uses an honest mailto handoff, not a fake server submission.
+[✓] Implement full desktop and mobile footer.
+[✓] Implement reusable colour image placeholders for future photographs.
+[✓] Implement SEO metadata, breadcrumbs and 404 page.
+[✓] Keyboard access, focus indicators, contrast and reduced motion support built in.
+[✓] All icons are SVG; no emoji or icon fonts.
+[✓] No fake contact details, reviews, credentials or project claims.
+[✓] No references to A1 Tiling Ltd or football club content in public-facing copy.
+[✓] No npm install or package installation was run.
+[✓] No node_modules folder was created or modified by the coding AI.
+[✓] Update this tracker with actual completed work.
+
+OWNER INPUTS STILL REQUIRED
+[ ] Confirm final company / trading name.
+[ ] Supply final logo (SVG preferred).
+[x] Business email set to info@v64digital.com.
+[ ] Supply telephone number.
+[ ] Supply WhatsApp number, if available.
+[ ] Confirm business address, if it should be published.
+[ ] Confirm service areas and exact services offered.
+[ ] Supply real project photographs and approved project descriptions.
+[ ] Supply genuine testimonials and permission, if any.
+[ ] Supply verified qualifications, insurance, memberships or warranties, if any.
+[ ] Supply real social-media profile URLs.
+[ ] Confirm website domain.
+[ ] Review and approve Privacy Policy and Terms before launch.
+
+HANDOVER NOTES
+- Edit src/data/siteConfig.ts to set company name, email, phone, WhatsApp, address, service areas and social URLs.
+- Until email is set, the contact form shows a non-functional note (no fake submit).
+- Until WhatsApp/phone are set, dock items for those channels are disabled.
+- Project placeholders live in src/data/projects.ts — replace with real photos later.
+- Service content lives in src/data/services.ts — adjust if owner confirms different services.
+- FAQs live in src/data/faqs.ts.
+- Routing is History API based (no react-router package).
+- Fonts: Manrope (headings) + Inter (body) via Google Fonts with system fallbacks.
+- Run: npm install && npm run dev (owner only).
+
+END OF TRACKING LOG

@@ -1,0 +1,1376 @@
+TILING WEBSITE
+MASTER WEBSITE BUILD SPECIFICATION
+Project directory: C:\tiling
+Primary reference website: https://www.a1tilingltd.co.uk/
+Glass / SVG reference website: https://anuaseyorifootballclub.netlify.app/
+Version: 1.0 | Prepared: 11 November 2026
+
+DOCUMENT PURPOSE
+This is the complete implementation brief for the coding AI. Build a polished,
+fully responsive tiling-company website using the existing React + TypeScript +
+Vite project setup. The owner will add real project photographs later. The
+coding AI must create attractive, carefully designed image placeholders rather
+than sourcing, downloading, or inventing project photography.
+
+IMPORTANT OWNER INPUTS
+The owner has not yet supplied the final company name, business address,
+telephone number, email address, WhatsApp number, service-area list, logo, or
+social-media profile URLs. Do not invent any of these. Create one central
+configuration file with clearly marked editable values. Where a contact value
+is unknown, show a neutral editable placeholder only in the source/configuration
+and do not publish a fake number, address, email, social account, or link.
+The website can be built with a temporary text wordmark such as "TILING"
+alongside an editable company-name setting. Do not present a fictional business
+identity as verified.
+
+================================================================================
+0. NON-NEGOTIABLE EXECUTION RULES
+================================================================================
+
+You are the lead product designer, senior frontend engineer, UX architect,
+conversion strategist, accessibility specialist, and QA engineer for this
+project.
+
+1. Read this entire build.txt before editing any code.
+2. Read track.txt and update it as work progresses.
+3. Inspect the existing project before changing files. Preserve useful setup,
+   dependencies, components, styles, and configuration.
+4. Project root is C:\tiling unless the owner later specifies otherwise.
+5. The owner will run npm install and all package installation commands.
+6. DO NOT run npm install, npm ci, yarn install, pnpm install, or any other
+   package installation command.
+7. DO NOT create, download, replace, or modify node_modules.
+8. Do not delete package-lock.json or another lockfile.
+9. Do not change dependency versions without explicit owner approval.
+10. Build with the packages already present. Prefer native browser features and
+    React/CSS. If a package is genuinely necessary and is not already present,
+    list the exact package and reason in the handover; do not install it.
+11. Frontend-only project. Do not create a backend, Express server, API, CMS,
+    database, authentication system, or PostgreSQL connection.
+12. Do not make fake network requests or pretend that a form has been sent to a
+    server. Forms must validate and use a clear email handoff (mailto) or
+    another owner-approved real destination.
+13. Build the actual website, not a screenshot, wireframe, static mockup, or
+    design-only page.
+14. Do not stop after the home page. Implement every required route and shared
+    component in this document.
+15. Do not copy A1 Tiling Ltd's wording, logo, images, exact layout, brand,
+    testimonials, project stories, company identity, or design. Use it only as
+    a reference for the breadth of tiling services, page content, and customer
+    journey.
+16. Do not copy the football club website's content or football branding. Use
+    it only as a reference for the quality of its SVG icon treatment, glass
+    surfaces, and mobile dock concept.
+17. Do not use any other company's logo, brand mark, or copyrighted artwork as
+    the tiling company's logo.
+18. Do not invent business history, years of experience, accreditations,
+    qualifications, insurance, memberships, awards, warranty terms, client
+    names, project values, testimonials, review ratings, or completed projects.
+19. Do not create fictional Google reviews or fake review counts.
+20. Do not claim that the business is "fully qualified", "insured", "approved",
+    "accredited", "award-winning", or "trusted by leading brands" unless the
+    owner supplies verifiable proof and approves the exact wording.
+21. Use British English, UK spelling, UK terminology, and GBP (£) only where
+    prices are actually provided. Do not invent prices.
+22. Keep all company identity, contact details, social URLs, WhatsApp URL,
+    footer credit, and image placeholder settings in central configuration.
+23. Every visible control must work. No dead buttons, fake links, or decorative
+    controls that look interactive.
+24. Use semantic HTML, accessible labels, keyboard support, visible focus
+    states, and reduced-motion support.
+25. Keep the code maintainable, componentised, and typed. Avoid one enormous
+    component or duplicated page markup.
+26. The final website must feel like a premium, original, carefully art-directed
+    2026 tiling brand.
+
+QUALITY BAR
+The site should feel refined, precise, tactile, architectural, and premium.
+It should immediately communicate professional wall and floor tiling, clean
+finishes, careful preparation, beautiful materials, and a straightforward
+quotation journey. It must not look like a generic trade template, a cheap
+builder theme, a basic Bootstrap site, a dashboard, or a copy of the reference.
+
+================================================================================
+1. PROJECT IDENTITY AND BRAND FOUNDATION
+================================================================================
+
+PROJECT TYPE
+A professional tiling contractor website serving domestic and commercial
+customers. The reference business demonstrates the expected subject coverage:
+commercial tiling, domestic tiling, kitchens, bathrooms, wet rooms, floors,
+walls, commercial kitchens and bathrooms, new builds, refurbishments, floor
+preparation, screeding, and specialist tile finishes.
+
+COMPANY NAME
+Not yet supplied. Use a central setting such as:
+companyName: 'YOUR TILING COMPANY'
+Do not hard-code a made-up company name into page copy. Make the name easy to
+replace in one configuration file. The text wordmark must adapt to the final
+name without breaking the header or footer.
+
+TAGLINE DIRECTION
+Create a strong, original, editable tagline. Suggested tone:
+"Precision in every tile. Quality in every finish."
+This is proposed marketing copy, not a claim about years, awards, or credentials.
+Other suitable copy directions:
+- Beautiful finishes. Carefully laid.
+- The detail is in the finish.
+- Expert tiling, thoughtfully delivered.
+- Surfaces made to look exceptional and perform beautifully.
+
+BRAND PERSONALITY
+- Premium and approachable.
+- Skilled and precise, without exaggerated claims.
+- Contemporary and architectural.
+- Calm, clean, confident, and detail-conscious.
+- Practical enough for homeowners and commercially capable.
+- Warm, clear, responsive, and easy to contact.
+- The website should sell workmanship and finish quality through layout,
+  language, process clarity, and visual detail.
+
+TARGET AUDIENCES
+1. Homeowners planning a kitchen, bathroom, hallway, floor, or full-room update.
+2. Customers renovating or refurbishing a property.
+3. Builders and main contractors requiring a tiling subcontractor.
+4. Developers and new-build contractors.
+5. Commercial property owners and facilities teams.
+6. Restaurants, cafés, retail, hospitality, offices, and other business premises.
+7. Customers requiring wet-room, large-format, porcelain, ceramic, or natural
+   stone tile installation.
+8. Customers who need preparation work such as levelling or screeding, if the
+   business confirms it offers these services.
+
+MARKET AND LANGUAGE
+The reference website is a UK tiling business. Use UK English:
+- "tiling", "flooring", "colour", "organise", "centre", "enquiry".
+- "quotation" and "quote".
+- "domestic" and "commercial".
+- "postcode", "mobile", "landline", and UK address formatting.
+- GBP (£) only if the owner provides pricing.
+Do not reuse A1 Tiling Ltd's Wigan, Manchester, Bolton, Preston, Liverpool,
+Lancashire, or other service-area claims as the new company's coverage.
+Service locations must remain configurable and unpublished until confirmed.
+
+BRAND COLOUR DIRECTION — ORANGE + GLASS
+Orange must be the defining accent. Combine it with warm white, charcoal,
+graphite, and deep near-black surfaces. Avoid a childish bright-orange-only
+look. Use orange with restraint and confidence.
+
+Suggested design tokens:
+- Deep charcoal: #17191C
+- Near black: #101214
+- Graphite: #262A2E
+- Warm white: #FAF8F4
+- Porcelain white: #FFFFFF
+- Warm stone: #E9E3DA
+- Pale sand: #F3EEE7
+- Primary orange: #F47721
+- Deep burnt orange: #C95712
+- Bright amber accent: #FF9A45
+- Soft peach: #FFD2AE
+- Muted text: #77736E
+- Border: #E8E1D8
+- Success: #287A52 (functional success only)
+- Error: #B42318 (validation only)
+
+Use CSS variables for all colours. Avoid scattering hex codes through
+components. Define semantic tokens in tokens.css. Ensure accessible contrast:
+orange is an accent and must not be used as tiny low-contrast body text on white.
+
+TYPOGRAPHY
+Use a premium modern sans-serif pairing:
+- Headings: Manrope, Plus Jakarta Sans, or an already installed equivalent.
+- Body: Inter, system sans, or an already installed equivalent.
+- Use fluid type sizes with clamp().
+- Strong display headlines with concise lines.
+- Body text should be comfortable to read, with a 55–75 character line length.
+- Use selective uppercase micro-labels only.
+- Do not use too many font weights.
+- Provide system fallbacks in case a font service is unavailable.
+Do not install font packages. If using a web font, use a stable stylesheet link
+only if internet access is available at runtime; the site must still work with
+fallback fonts.
+
+LOGO
+The owner may supply a logo later. Until then:
+- Build a typographic wordmark from the editable company name.
+- Make a reusable Logo component.
+- Support future SVG, PNG, or WebP logo replacement.
+- Do not invent a complex emblem or tile company badge.
+- Provide sensible logo sizing and alignment in header and footer.
+- Do not use A1 Tiling Ltd's logo.
+
+================================================================================
+2. DESIGN SYSTEM — PREMIUM ORANGE GLASSMORPHISM
+================================================================================
+
+DESIGN REFERENCES
+Main content and service coverage:
+https://www.a1tilingltd.co.uk/
+
+Glass, SVG icons, and mobile navigation inspiration:
+https://anuaseyorifootballclub.netlify.app/
+
+The second reference is owned by the project owner. Inspect its public-facing
+implementation and visual result. Reuse the design principles and create
+original code for this project. Do not copy its football content, club identity,
+logos, or unrelated page content.
+
+OVERALL ART DIRECTION
+Create a premium tiling brand with a distinctive orange-accented glass identity.
+The design should combine:
+- Warm, gallery-like white/stone content areas.
+- Deep charcoal sections for contrast.
+- Orange accent lines, buttons, active states, and small visual details.
+- Carefully layered frosted-glass panels.
+- Strong typographic hierarchy.
+- Large editorial headings.
+- Spacious grids and asymmetric compositions.
+- Tile-inspired geometry, grout lines, modular grids, and surface textures.
+- Premium photographic placeholders that the owner can replace.
+- A floating five-action glass mobile dock.
+- Crisp inline SVG icons throughout the navigation and key interactions.
+
+GLASS EFFECT — MUST BE PREMIUM
+Use true glassmorphism selectively, not as a cheap translucent overlay on every
+element. Use a layered combination of transparency, backdrop blur, subtle
+saturation, thin borders, and controlled shadow.
+
+Suggested CSS:
+.glass-surface {
+  background: rgba(255, 255, 255, 0.66);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 12px 36px rgba(32, 24, 16, 0.10);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+}
+.glass-dark {
+  background: rgba(20, 22, 24, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+.glass-orange {
+  background: rgba(244, 119, 33, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow: 0 12px 34px rgba(125, 57, 15, 0.16);
+  backdrop-filter: blur(18px) saturate(155%);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+}
+
+These are starting values, not a requirement to apply the same effect
+everywhere. Add a graceful fallback using a more opaque background when
+backdrop-filter is unsupported. Text itself must remain fully opaque and
+readable. Do not place dense paragraphs directly over complex backgrounds.
+
+Create reusable classes/components:
+- .glass-panel
+- .glass-nav
+- .glass-card
+- .glass-button
+- .glass-dock
+- .glass-dock-item
+- .glass-overlay
+- .glass-badge
+- .glass-border
+- .glass-dark
+- .glass-orange
+
+MATERIAL AND TILE-INSPIRED VISUAL DETAILS
+- Subtle grout-line grids.
+- Large-format tile proportions.
+- Fine stone or porcelain-like CSS textures.
+- Repeated rectangular modules.
+- Precise alignment and narrow dividers.
+- A small amount of warm metallic/amber accent.
+- Avoid excessive decorative patterns.
+- Keep the design sophisticated, not rustic or overly industrial.
+
+BUTTONS
+- Primary CTA: orange fill, dark or white text with verified contrast.
+- Secondary CTA: transparent or warm-white surface with dark border.
+- Glass CTA: translucent, blurred surface with clear border and strong contrast.
+- Buttons should have hover, focus-visible, active, and disabled states.
+- Use a subtle arrow icon where appropriate.
+- Never make every button a pill. Use a considered medium radius.
+- Ensure touch targets are comfortable on mobile.
+
+MOTION
+Use refined, restrained motion:
+- Small reveal/opacity transitions for sections.
+- Slight image-placeholder scale or gradient shift on hover.
+- Small arrow movement on CTA hover.
+- Header surface transition on scroll.
+- Dock active-state transition.
+- No excessive floating, particles, cursor trails, or distracting effects.
+- Respect prefers-reduced-motion.
+- Essential content must be visible without animation.
+- Do not install an animation library.
+
+RESPONSIVE DESIGN
+Build mobile-first. Test at:
+- 320px
+- 360px
+- 390px
+- 430px
+- 768px
+- 1024px
+- 1440px
+- 1920px
+No horizontal overflow. The mobile dock must not cover form fields, buttons,
+cookie notices, or important page content. Reserve bottom space for the dock
+and account for safe-area insets on iOS.
+
+================================================================================
+3. IMAGE STRATEGY — OWNER WILL ADD PHOTOGRAPHS LATER
+================================================================================
+
+THIS IS A STRICT REQUIREMENT.
+The owner will provide images later. For now, create beautiful colour image
+placeholders only. Do not download stock photos. Do not scrape A1 Tiling Ltd
+photographs. Do not use photographs from the football website. Do not use
+random external image URLs. Do not generate fake project images and present
+them as actual company work.
+
+Create reusable placeholder components:
+- ImagePlaceholder
+- HeroImagePlaceholder
+- ProjectImagePlaceholder
+- ServiceImagePlaceholder
+- GalleryImagePlaceholder
+
+Each placeholder should:
+1. Have a fixed or responsive aspect ratio.
+2. Use premium orange/amber/charcoal gradients and subtle tile/grout textures.
+3. Include a small understated icon or label such as "Project image to be added"
+   only if useful in the owner-facing development state.
+4. Preserve the intended crop, dimensions, and layout so replacing it later
+   does not require redesigning the page.
+5. Support a configurable image source later through a data object.
+6. Have a descriptive alt-text field ready for the real image.
+7. Avoid displaying "demo", "sample", "stock photo", or "AI generated" on the
+   public website.
+8. Use no fake before/after claims.
+9. Use a neutral abstract visual if public-facing labels would make it look
+   unfinished. The owner will add real photography before launch.
+
+Use different placeholder colour compositions for:
+- Main hero: deep charcoal with orange light sweep and tile geometry.
+- Bathroom: warm stone and soft amber.
+- Kitchen: porcelain white with burnt-orange accent.
+- Commercial: charcoal, orange, and geometric lines.
+- Floor tiling: warm stone, sand, and orange edge.
+- Wet room: pale stone with restrained orange glow.
+- Large format: oversized rectangular grid and subtle depth.
+- Portfolio cards: a cohesive family of tile-like colour panels.
+
+Do not place external remote image links in production components. Keep the
+placeholder system data-driven so owner-provided images can be added later.
+
+================================================================================
+4. SVG ICON SYSTEM — HIGH PRIORITY
+================================================================================
+
+ALL WEBSITE ICONS MUST BE SVG.
+Do not use emoji as icons. Do not use Unicode symbols as substitute icons.
+Do not use raster PNG/JPG icons. Avoid icon fonts.
+
+The uploaded Excellent Builders ZIP contains a useful reference implementation:
+- src/components/ui/Icons.tsx: inline SVG icon components.
+- src/components/layout/Header.tsx: SVG icons in navigation items.
+- src/components/layout/MobileDock.tsx: five-item mobile glass dock concept.
+- src/styles/components.css and src/styles/layout.css: reusable glass styles.
+Use this as a design/implementation reference. Do not simply copy Excellent
+Builders content or blue theme. Adapt the approach to the orange tiling brand.
+
+SVG IMPLEMENTATION RULES
+- Prefer original inline SVG components in a central Icons.tsx file.
+- Use consistent 24x24 viewBox for most interface icons.
+- Use currentColor for stroke/fill so icons inherit theme colours.
+- Use appropriate stroke widths, rounded line caps, and line joins.
+- Use aria-hidden="true" for decorative icons.
+- For icon-only buttons, provide an accessible aria-label.
+- For meaningful standalone SVG graphics, provide a title or accessible label.
+- Keep SVGs crisp at all screen densities.
+- Use well-known icon visual language and original inline SVG path markup.
+- Use an open-source icon library only if it is already installed and its
+  licensing is appropriate. Do not install packages.
+- If using third-party SVG paths, check licence/attribution requirements and
+  retain required notices. Do not copy random SVGs from untrusted sites.
+- Do not inline enormous decorative SVGs that harm performance.
+
+REQUIRED ICONS
+Create a consistent icon set for:
+- Home
+- About
+- Tiling Services
+- Commercial Tiling
+- Domestic Tiling
+- Projects / Gallery
+- Process
+- Contact / Enquiry
+- Get a Quote
+- Email
+- WhatsApp
+- Phone
+- Location / Map pin
+- Menu
+- Close
+- Chevron down
+- Chevron right / arrow
+- Check / tick
+- Calendar
+- Clock
+- Shield / quality
+- Tile / grid / layers
+- Wall
+- Floor
+- Bathroom / shower
+- Kitchen
+- Building / commercial
+- Tools / preparation
+- Instagram
+- Facebook
+- LinkedIn
+- YouTube
+- TikTok (only if a real account is supplied)
+- External link
+- Upload / image placeholder
+- Back to top
+
+Use a shared icon component API, e.g.:
+<IconHome size={20} />
+<IconTile size={20} />
+<IconWhatsApp size={22} />
+All icons must be actual SVG markup.
+
+SOCIAL ICONS
+Social icons may appear in the full footer and social area only when the owner
+supplies real profile URLs. Do not assume an account exists. If no URL has been
+provided, omit the link rather than inventing one. Social icon buttons must have
+accessible labels and open external pages safely using target="_blank" and
+rel="noopener noreferrer" where appropriate.
+
+================================================================================
+5. NAVIGATION AND SITE STRUCTURE
+================================================================================
+
+Build a clear and premium navigation system. Include SVG icons beside navigation
+labels, not only text. Keep the desktop navigation clean and avoid clutter.
+
+Suggested desktop navigation:
+- Home
+- About
+- Tiling Services (dropdown)
+- Our Work
+- Our Process
+- Contact
+- Prominent "Get a Quote" CTA
+
+Dropdown for Tiling Services:
+- All Tiling Services
+- Domestic & Residential Tiling
+- Commercial Tiling
+- Bathroom Tiling
+- Kitchen Tiling
+- Wet Rooms
+- Wall & Floor Tiling
+- Porcelain & Large-Format Tiles
+- Natural Stone Tiling
+- New Build & Refurbishment Tiling
+- Floor Preparation (only publish if owner confirms this service)
+
+On smaller screens, use a well-designed full-height or full-width mobile menu
+with SVG icons, a clear close button, keyboard support, and obvious CTA.
+
+REQUIRED ROUTES
+Implement these pages. Use a simple existing router or the History API if no
+routing package is installed. Do not install a router package.
+
+1. Home: /
+2. About: /about
+3. Tiling Services overview: /tiling-services
+4. Domestic & Residential Tiling: /tiling-services/domestic
+5. Commercial Tiling: /tiling-services/commercial
+6. Bathroom Tiling: /tiling-services/bathroom
+7. Kitchen Tiling: /tiling-services/kitchen
+8. Wet Room Tiling: /tiling-services/wet-rooms
+9. Wall Tiling: /tiling-services/wall-tiling
+10. Floor Tiling: /tiling-services/floor-tiling
+11. Porcelain & Large-Format Tiling: /tiling-services/porcelain-large-format
+12. Natural Stone Tiling: /tiling-services/natural-stone
+13. New Build & Refurbishment Tiling: /tiling-services/new-build-refurbishment
+14. Projects / Our Work: /projects
+15. Project detail template: /projects/:slug (editable content structure only;
+    do not invent real completed projects)
+16. Our Process: /process
+17. Frequently Asked Questions: /faqs
+18. Get a Quote / Contact: /contact
+19. Privacy Policy: /privacy
+20. Terms: /terms
+21. Not Found: fallback 404 page
+
+If the owner wants fewer routes later, the pages can be consolidated. For this
+build, create the shared templates and ensure all links work.
+
+================================================================================
+6. HEADER AND DESKTOP NAVIGATION
+================================================================================
+
+HEADER DESIGN
+- Sticky or fixed header with refined glass treatment.
+- On top of the hero, use a transparent or dark glass surface.
+- After scrolling, transition to a more opaque warm-white or charcoal glass
+  surface depending on the current section.
+- Logo/wordmark on the left.
+- Desktop navigation centred or carefully aligned.
+- Get a Quote CTA on the right.
+- SVG icons beside selected nav labels.
+- Active route clearly indicated with orange accent.
+- Dropdown opens by click and hover where suitable; do not make it hover-only.
+- Dropdown must be keyboard accessible and work on touch devices.
+- Close dropdown when clicking outside, pressing Escape, or navigating.
+
+MOBILE HEADER
+- Compact logo/wordmark.
+- Accessible menu toggle with inline SVG menu and close icons.
+- Mobile menu includes all primary routes and service links.
+- Clear Get a Quote CTA.
+- Email/phone details only if supplied.
+- Body scroll locking while menu is open.
+- Escape closes the menu and returns focus to the toggle.
+- Ensure no hidden menu item remains keyboard-focusable when closed.
+
+NAVIGATION ICONS
+Use the shared SVG icon components. Examples:
+- Home uses IconHome.
+- About uses IconAbout.
+- Tiling Services uses IconTiles or IconLayers.
+- Our Work uses IconGallery.
+- Process uses IconProcess.
+- Contact uses IconContact.
+- Get a Quote uses IconQuote or IconArrowRight.
+Icons should be consistent in visual weight and sizing.
+
+================================================================================
+7. FIVE-ITEM GLASS MOBILE DOCK — EXACT ORDER
+================================================================================
+
+This is one of the most important design requirements. Build a fixed floating
+glass navigation dock at the bottom of the mobile screen with exactly five
+items in this exact order:
+
+1. Get a Quote
+2. Email
+3. Home
+4. Tiling Services
+5. WhatsApp
+
+HOME MUST BE IN THE MIDDLE.
+Do not change the order. Do not place Home at the left or right. The five dock
+items must be visually balanced, with Home treated as the central anchor and
+slightly emphasised.
+
+REFERENCE
+Use the mobile bottom navigation concept from:
+https://anuaseyorifootballclub.netlify.app/
+
+Create an original version with the orange tiling theme. It should feel premium,
+frosted, glassy, and tactile. Do not copy the football club's branding.
+
+DOCK DESIGN
+- Fixed at the bottom, centred horizontally.
+- Use a floating glass container with rounded corners.
+- Warm translucent glass background with backdrop blur and saturation.
+- Thin bright border and soft layered shadow.
+- Orange accent glow or active indicator, used subtly.
+- Five equally distributed touch targets.
+- Each item has a crisp inline SVG icon and a short label.
+- Home is central and visually distinctive: slightly raised, larger icon or
+  orange glass disc, but not so large that it disrupts the five-item balance.
+- Active route state for Home and Tiling Services.
+- The Get a Quote item should be visually prominent without dominating.
+- Email and WhatsApp should open their proper handoff destinations.
+- Do not show placeholder email or phone links.
+- Use safe-area inset bottom padding.
+- Add bottom padding to page content so the dock never covers content.
+- Hide or adapt the dock at wider desktop breakpoints if it would be intrusive.
+  On desktop, the normal header and footer remain primary navigation.
+- Keep the dock visible and usable on mobile pages, including Contact and forms.
+- The dock must not overlap a submit button or form input.
+- Provide aria-labels and visible focus styles.
+- Ensure text labels remain readable at 320px width.
+- Avoid five separate large circles that consume the whole screen; use one
+  coherent dock surface with five icon/label groups.
+
+LINK BEHAVIOUR
+1. Get a Quote -> /contact (or the quote section on contact page).
+2. Email -> mailto using the owner-supplied contact email. If missing, omit the
+   active link or provide a non-interactive disabled item only if the owner
+   explicitly asks to show it. Do not use a fake address.
+3. Home -> /
+4. Tiling Services -> /tiling-services
+5. WhatsApp -> https://wa.me/<owner-supplied-international-number> with digits
+   only. If number is missing, do not fabricate one or point to a fake chat.
+
+Dock component:
+- src/components/layout/MobileDock.tsx
+- data/config must be read from central siteConfig.
+- SVGs must come from the shared Icons.tsx.
+- Use the exact order above.
+
+================================================================================
+8. FOOTER
+================================================================================
+
+Create a full premium desktop footer in addition to the mobile dock. The mobile
+dock is not a replacement for the main footer.
+
+FOOTER CONTENT
+- Logo / editable company wordmark.
+- Short, original company statement.
+- Tiling service links.
+- Useful navigation links.
+- Contact information only when owner-supplied.
+- Social media SVG icons only when real URLs are configured.
+- Service-area statement only when confirmed.
+- Privacy and Terms links.
+- Copyright line with dynamic year.
+- Optional back-to-top button with SVG icon.
+- A prominent but tasteful "Ready to start your tiling project?" CTA.
+- Footer must look complete even when some contact details are not supplied.
+
+FOOTER DESIGN
+- Deep charcoal or warm-black background.
+- Orange accent rule or small orange gradient detail.
+- High-contrast typography.
+- Carefully spaced columns on desktop.
+- Stacked and easy to scan on mobile.
+- Use glass only for selected CTA or social icon surfaces.
+- Avoid a cluttered wall of links.
+- All links must be real and functional.
+- Do not invent social media profiles.
+
+================================================================================
+9. HOME PAGE — FULL SECTION PLAN
+================================================================================
+
+The homepage must be polished, complete, and conversion-focused. Suggested
+section order:
+
+A. HERO
+- Full-width premium hero.
+- A strong headline such as "Tiling, finished to a higher standard."
+- Supporting copy describing domestic and commercial tiling, but no unverified
+  claims.
+- Primary CTA: Get a Quote.
+- Secondary CTA: Explore Tiling Services.
+- Large abstract hero image placeholder with charcoal, orange, warm stone,
+  and tile-grid texture.
+- A frosted glass detail card over the hero with a concise message such as
+  "Wall & floor tiling / Domestic & commercial".
+- Do not use real competitor imagery.
+
+B. INTRODUCTION
+- Short introduction to the tiling business.
+- Focus on careful preparation, accurate setting-out, clean lines, and a
+  considered finish.
+- Avoid unsupported claims about years of experience.
+
+C. SERVICE OVERVIEW
+Use a visually rich grid of service cards:
+- Domestic & Residential
+- Commercial
+- Bathrooms
+- Kitchens
+- Wet Rooms
+- Wall Tiling
+- Floor Tiling
+- Porcelain & Large Format
+- Natural Stone
+- New Build & Refurbishment
+Each card includes:
+- Colour image placeholder.
+- SVG icon.
+- Clear heading.
+- One or two lines of unique copy.
+- Link to the correct service page.
+- Hover/focus state.
+
+D. FEATURED SERVICE / LARGE-FORMAT TILING
+- An editorial split layout with a large placeholder.
+- Explain careful handling, layout planning, substrate suitability, and finish.
+- Do not promise technical capabilities not confirmed by the owner.
+
+E. DOMESTIC AND COMMERCIAL
+- Two contrasting panels.
+- Domestic side speaks to homeowners and personal spaces.
+- Commercial side speaks to contractors and business premises.
+- Both have a clear service link.
+
+F. OUR APPROACH
+Use 3–5 steps:
+1. Initial enquiry.
+2. Discuss the space and requirements.
+3. Review the substrate, tile choice, and preparation needs.
+4. Plan the installation.
+5. Complete the work and review the finish.
+Avoid promising fixed completion times.
+
+G. PROJECT GALLERY PREVIEW
+- 3–6 placeholder project cards.
+- Clearly structure the content for owner-supplied photographs later.
+- Do not label invented projects as completed customer work.
+- Use neutral categories such as "Bathroom tiling", "Kitchen floor", "Commercial space"
+  only as editable gallery categories, not claims of actual completed work.
+- If no verified projects exist, use a gallery introduction and placeholder
+  panels that are not falsely attributed.
+
+H. WHY DETAILS MATTER
+- Preparation.
+- Setting out.
+- Tile alignment.
+- Grout consistency.
+- Edge and trim detailing.
+- Clean handover.
+Use grounded craft-focused language, not unverifiable superlatives.
+
+I. FAQ PREVIEW
+Include useful questions:
+- Do you provide domestic and commercial tiling?
+- Can I request a quote?
+- Do you install porcelain and natural stone?
+- Can you tile bathrooms and wet rooms?
+- Do you work on new builds and refurbishments?
+- Do I need to choose my tiles before contacting you?
+Answers must be honest and editable.
+
+J. FINAL CTA
+- Strong orange-on-charcoal or glass panel.
+- "Let's talk about your tiling project."
+- Get a Quote button.
+- Contact link.
+
+================================================================================
+10. ABOUT PAGE
+================================================================================
+
+Create an About page that builds confidence without inventing a company history.
+
+Sections:
+- Page hero with abstract image placeholder.
+- A clear introduction to the business and its approach.
+- What the business focuses on: preparation, accuracy, workmanship, tidy
+  working practices, communication, and finish quality.
+- Domestic and commercial capability explanation.
+- Values: care, precision, reliability, communication, respect for the space.
+- A simple working approach / process preview.
+- CTA to get a quote.
+
+Do not invent:
+- Founding year.
+- Number of employees.
+- Years of experience.
+- Founder biography.
+- Qualifications.
+- Memberships.
+- Awards.
+- Insurance claims.
+- Client list.
+If owner later provides verified information, add it to central editable data.
+
+================================================================================
+11. TILING SERVICES OVERVIEW AND SERVICE DETAIL PAGES
+================================================================================
+
+SERVICES OVERVIEW
+Create a premium introduction and clear service grid. Include short descriptions
+and direct links to all service detail pages. Include a CTA for enquiries.
+
+SERVICE DETAIL TEMPLATE
+Every service detail page must use a reusable template with:
+- Breadcrumbs.
+- Page-specific hero heading and introduction.
+- Large colour placeholder.
+- What the service covers.
+- Typical project considerations.
+- Materials / tile types, where relevant.
+- Preparation and installation considerations.
+- Who the service is for.
+- Related services.
+- FAQ items.
+- CTA to Get a Quote.
+- SEO title and meta description.
+Do not duplicate identical generic paragraphs on every service page. Each page
+must have genuinely distinct, relevant content.
+
+DOMESTIC & RESIDENTIAL TILING
+Cover:
+- Residential wall tiling.
+- Residential floor tiling.
+- Kitchens, bathrooms, hallways, utility areas, and other living spaces.
+- Ceramic, porcelain, and natural stone where appropriate.
+- Individual room projects and larger home improvements.
+Avoid unsupported promises about a full building or bathroom refit if only
+tiling is offered.
+
+COMMERCIAL TILING
+Cover:
+- Commercial wall and floor tiling.
+- Retail, hospitality, office, restaurant, and other commercial environments.
+- New-build and refurbishment contexts.
+- Practical considerations: durability, maintenance, access, sequencing,
+  business operations, and project coordination.
+- Do not claim named commercial clients or large-project experience unless
+  owner verifies it.
+
+BATHROOM TILING
+Cover:
+- Bathroom walls and floors.
+- Shower areas and splash zones.
+- Tile layout and alignment.
+- Wet-area suitability and substrate preparation.
+- Ceramic and porcelain options.
+- Coordination with other bathroom trades where appropriate.
+Do not claim to provide plumbing, electrical, waterproofing certification, or
+complete bathroom installation unless owner confirms these services.
+
+KITCHEN TILING
+Cover:
+- Kitchen floors.
+- Splashbacks.
+- Wall tiling.
+- Utility areas.
+- Tile layout around cabinets, worktops, and fixtures.
+- Cleaning and maintenance considerations.
+Use an editorial kitchen placeholder.
+
+WET ROOM TILING
+Cover:
+- Wet-room floor and wall finishes.
+- Falls, drainage interfaces, waterproofing system coordination, and tile
+  suitability as technical considerations.
+- Make clear that specialist waterproofing and substrate systems must be
+  confirmed for each project.
+- Do not claim certification or guarantee waterproofing unless owner provides
+  verified details.
+
+WALL TILING
+Cover:
+- Kitchen walls and splashbacks.
+- Bathroom walls.
+- Feature walls.
+- Commercial wall finishes.
+- Tile setting-out, alignment, edge finishing, and grout details.
+
+FLOOR TILING
+Cover:
+- Domestic and commercial floors.
+- Porcelain and ceramic floors.
+- Hallways, kitchens, bathrooms, and suitable commercial spaces.
+- Substrate checks, levels, movement joints, and transitions as considerations.
+- Do not claim every substrate is suitable without inspection.
+
+PORCELAIN & LARGE-FORMAT TILING
+Cover:
+- Large-format porcelain panels and tiles.
+- Layout and visual balance.
+- Handling and installation planning.
+- Substrate flatness and preparation.
+- Cuts, edges, trims, and grout joints.
+- Do not claim specialist lifting equipment or specific panel sizes unless
+  confirmed.
+
+NATURAL STONE TILING
+Cover:
+- Natural stone floor and wall finishes.
+- Variation in colour and texture.
+- Sealing and maintenance requirements as material-dependent considerations.
+- Suitability and care advice should be confirmed for the specific stone.
+- Do not claim specialist stone restoration if not confirmed.
+
+NEW BUILD & REFURBISHMENT TILING
+Cover:
+- Tiling packages within new-build projects.
+- Refurbishment and improvement works.
+- Coordination with other trades and project schedules.
+- Residential and commercial contexts.
+- Do not invent contract sizes, developer relationships, or project references.
+
+FLOOR PREPARATION / LEVELLING / SCREEDING
+Only create a dedicated page or advertise these as available services if the
+owner confirms they are offered. Until confirmed, describe preparation as an
+important assessment step, not a service guarantee. Never promise screeding,
+levelling, underfloor heating, or substrate repair without owner approval.
+
+================================================================================
+12. PROJECTS / GALLERY
+================================================================================
+
+Create a beautiful project gallery structure, designed for the owner to add
+photographs later.
+
+Requirements:
+- Category filters: All, Bathrooms, Kitchens, Floors, Commercial, Wet Rooms,
+  Feature Walls, Other.
+- Use attractive colour placeholders.
+- Cards should have consistent aspect ratios.
+- Hover effect may slightly zoom the placeholder.
+- Clicking a card opens a reusable project detail route or modal.
+- Include a clear empty state if there are no owner-approved projects.
+- Make the gallery data-driven from src/data/projects.ts.
+- Every entry should have fields for image, alt text, category, title, summary,
+  location (optional), scope, materials (optional), and description.
+- Do not make up a customer, town, project date, tile manufacturer, project
+  value, or result.
+- Do not label placeholders as actual completed work.
+- Make replacing each placeholder with owner-supplied photos straightforward.
+
+Project detail page:
+- Large hero image placeholder.
+- Project title and category.
+- Overview.
+- Scope of tiling work.
+- Materials, only if owner supplies.
+- Gallery images.
+- Related services.
+- CTA.
+All content must be editable and clearly marked in code as owner content.
+
+================================================================================
+13. OUR PROCESS PAGE
+================================================================================
+
+Create a simple, premium process page that explains how a customer can proceed.
+
+Suggested steps:
+1. Make an enquiry.
+2. Share project details, location, and any plans or photographs.
+3. Discuss requirements and arrange a visit or assessment if appropriate.
+4. Review tile choices, preparation, scope, and quotation.
+5. Agree the work and schedule.
+6. Carry out installation and review the finished work.
+
+Do not promise free quotations, site visits, response times, or fixed lead times
+unless the owner confirms them.
+
+Add an FAQ and CTA. Use a visual timeline with SVG icons.
+
+================================================================================
+14. FAQ PAGE
+================================================================================
+
+Build a searchable or grouped FAQ page with accessible accordion controls.
+Use real button elements with aria-expanded and associated panels. Keyboard
+navigation must work.
+
+Suggested FAQ topics:
+- Which areas do you cover?
+- Do you work on domestic and commercial projects?
+- Can I request a quotation?
+- Can I supply my own tiles?
+- Do you install porcelain and large-format tiles?
+- Do you tile kitchens and bathrooms?
+- Do you work on wet rooms?
+- Do you offer floor preparation or levelling?
+- How should I prepare the room before work starts?
+- How do I send photographs or plans?
+- How do I arrange a project discussion?
+
+Do not invent definitive policy answers where the owner has not provided one.
+Use editable, honest answers and mark unanswered business-specific details for
+owner completion before launch.
+
+================================================================================
+15. CONTACT / GET A QUOTE PAGE
+================================================================================
+
+This page is a primary conversion route.
+
+PAGE CONTENT
+- Clear heading: "Tell us about your tiling project."
+- Short, friendly explanation.
+- Contact details only when confirmed by the owner.
+- Quote/enquiry form.
+- Optional contact-method cards for telephone, email, and WhatsApp, but only
+  render destinations that are configured with real values.
+- Service-area information only after confirmation.
+- A colour image placeholder or orange glass panel to balance the form.
+- Helpful note about sharing measurements, plans, tile choices, and photographs.
+
+FORM FIELDS
+- Full name (required).
+- Email address (required; validate format).
+- Telephone number (optional).
+- Postcode / project location (optional or required only if owner decides).
+- Project type (select from service categories).
+- Domestic or commercial (select).
+- Approximate project timing (optional).
+- Project description (required).
+- Preferred contact method (optional).
+- Consent checkbox with a clear privacy notice link.
+
+FORM BEHAVIOUR
+- Client-side validation.
+- Accessible error messages.
+- Preserve typed values if validation fails.
+- Prevent accidental double submission.
+- No fake backend submission.
+- If an owner-approved email address is configured, create a mailto handoff
+  with URL-encoded subject and body.
+- Clearly tell the visitor that their email application will open and they must
+  send the message themselves.
+- Do not display "Your message has been sent" when no server received it.
+- If email is not configured, do not render a submit button that cannot work.
+  Show an owner-facing development note only in the code, not as public copy.
+- Add a success-style handoff message only after the browser has attempted the
+  mailto action, and word it accurately: "Your email app should open with your
+  enquiry ready. Please send it from there."
+
+PHONE / WHATSAPP
+- Use tel: only with an owner-provided phone number.
+- Use https://wa.me/ with digits-only international number supplied by owner.
+- Never invent a UK number or use the reference business number.
+- Never reuse A1 Tiling Ltd's email or phone.
+
+================================================================================
+16. SOCIAL MEDIA
+================================================================================
+
+The owner has not supplied social account URLs. Do not invent social handles
+or links. Build reusable social icon components and configuration fields for:
+- Instagram
+- Facebook
+- LinkedIn
+- YouTube
+- TikTok
+- Pinterest (optional)
+
+Only show icons for real owner-supplied destinations. If no social links are
+configured, hide the social link row or show no social icons. Do not show
+dead "#" links.
+
+================================================================================
+17. SEO, METADATA, AND STRUCTURED CONTENT
+================================================================================
+
+Implement page-specific:
+- document title.
+- meta description.
+- canonical URL placeholder/configuration if domain supplied.
+- Open Graph title and description.
+- Open Graph image placeholder if owner later supplies an image.
+- descriptive H1 on every route.
+- logical heading hierarchy.
+- meaningful link labels.
+- alt text for owner-supplied images.
+- internal links between related services.
+- breadcrumbs for nested service and project pages.
+
+SEO CONTENT
+Use natural language for relevant service terms:
+- tiling services.
+- domestic tiling.
+- commercial tiling.
+- bathroom tiling.
+- kitchen tiling.
+- wall tiling.
+- floor tiling.
+- wet room tiling.
+- porcelain tiling.
+- large-format tiles.
+- natural stone tiling.
+- new build tiling.
+- refurbishment tiling.
+Do not stuff locations or keywords. Do not mention the reference company's
+service locations as the new company's locations.
+
+Structured data:
+- Use LocalBusiness / HomeAndConstructionBusiness only when owner provides
+  verified company identity, address, phone, URL, and service details.
+- Do not generate fake ratings or review schema.
+- If data is incomplete, omit structured data rather than publish invalid or
+  fabricated facts.
+
+================================================================================
+18. TECHNICAL ARCHITECTURE
+================================================================================
+
+Use the existing React + TypeScript + Vite structure. Inspect before editing.
+
+Suggested organisation:
+src/
+  components/
+    layout/
+      Header.tsx
+      Footer.tsx
+      MobileDock.tsx
+      Breadcrumbs.tsx
+      PageShell.tsx
+    ui/
+      Button.tsx
+      GlassPanel.tsx
+      ImagePlaceholder.tsx
+      SectionHeading.tsx
+      ServiceCard.tsx
+      ProjectCard.tsx
+      Accordion.tsx
+      Icons.tsx
+      QuoteForm.tsx
+  data/
+    siteConfig.ts
+    navigation.ts
+    services.ts
+    projects.ts
+    faqs.ts
+  pages/
+    HomePage.tsx
+    AboutPage.tsx
+    ServicesPage.tsx
+    ServiceDetailPage.tsx
+    ProjectsPage.tsx
+    ProjectDetailPage.tsx
+    ProcessPage.tsx
+    FAQsPage.tsx
+    ContactPage.tsx
+    PrivacyPage.tsx
+    TermsPage.tsx
+    NotFoundPage.tsx
+  styles/
+    tokens.css
+    global.css
+    components.css
+    layout.css
+  utils/
+    router.ts
+    seo.ts
+    contact.ts
+  main.tsx
+  App.tsx
+
+This is a suggested architecture, not a command to destroy an existing project.
+Preserve useful components and adapt them.
+
+CENTRAL CONFIGURATION
+Create src/data/siteConfig.ts with editable fields:
+- companyName (empty/owner placeholder).
+- tagline.
+- websiteDomain (empty until supplied).
+- logo source (empty until supplied).
+- contact email (configured as info@v64digital.com).
+- telephone display and tel destination (empty until supplied).
+- WhatsApp international number and wa.me destination (empty until supplied).
+- business address (empty until supplied).
+- service areas (empty array until supplied).
+- social URLs (empty until supplied).
+- copyright year dynamic.
+- footer designer credit (only if owner supplies wording).
+No contact data should be duplicated across components.
+
+ROUTING
+- Use existing router if already installed.
+- Otherwise implement a small robust pathname-based router with History API.
+- Handle popstate.
+- Scroll to top on navigation except intentional anchor navigation.
+- Support 404.
+- Ensure internal links do not cause broken navigation.
+- Use standard anchor hrefs for accessible navigation where possible.
+- Do not install packages.
+
+STYLING
+- Use CSS variables.
+- Use CSS Grid and Flexbox.
+- Use modern CSS features with graceful fallback.
+- Avoid style attributes repeated across components.
+- Keep global styles small and organised.
+- Include focus-visible styles.
+- Include prefers-reduced-motion.
+- Use @supports for backdrop-filter.
+- Ensure glass surfaces have readable fallback colours.
+- Use object-fit: cover only when real images are present; placeholders must keep
+  their own designed visual appearance.
+
+PERFORMANCE
+- Avoid unnecessary dependencies.
+- Lazy-load below-the-fold real images when added.
+- Avoid large animation packages.
+- Avoid layout shifts by setting aspect ratios and dimensions.
+- Use efficient CSS and avoid excessive blur layers on low-end mobile.
+- Ensure no console errors or React key warnings.
+- Ensure no external asset dependency is required for the website to render.
+
+================================================================================
+19. ACCESSIBILITY AND RESPONSIVE QA
+================================================================================
+
+ACCESSIBILITY
+- Semantic header, nav, main, section, footer.
+- One clear H1 per page.
+- Skip-to-content link.
+- Correct heading order.
+- Visible keyboard focus.
+- Accessible dropdowns and accordions.
+- Form labels and associated descriptions.
+- Error messages connected to invalid inputs.
+- SVG icons hidden from screen readers when decorative.
+- Icon-only buttons have aria-label.
+- Sufficient colour contrast.
+- No colour-only meaning.
+- Respect prefers-reduced-motion.
+- Do not trap focus in a closed menu.
+- Ensure dock items have accessible names.
+- Keep dock text visible or accessible at all times.
+
+RESPONSIVE CHECKLIST
+Test:
+- 320px mobile.
+- 360px mobile.
+- 390px mobile.
+- 430px mobile.
+- 768px tablet.
+- 1024px laptop.
+- 1440px desktop.
+- 1920px wide screen.
+
+Verify:
+- No horizontal scrolling.
+- Header does not collide with logo or CTA.
+- Dropdowns remain inside viewport.
+- Mobile menu is scrollable.
+- Five dock items fit without clipping.
+- Home remains exactly in the centre.
+- Dock does not cover page content or form actions.
+- Footer columns stack elegantly.
+- Placeholder aspect ratios remain consistent.
+- Forms remain easy to complete on mobile.
+- Typography scales fluidly.
+- Touch targets are comfortably sized.
+
+================================================================================
+20. CONTENT WRITING RULES
+================================================================================
+
+Write original, polished, useful website copy. Avoid generic filler.
+
+VOICE
+- Clear and confident.
+- Craft-focused.
+- Premium but approachable.
+- Specific and helpful.
+- Honest about what is known and unknown.
+- Focus on process, preparation, materials, alignment, detailing, finish, and
+  suitability.
+
+DO NOT:
+- Copy A1 Tiling Ltd's paragraphs.
+- Use fake reviews.
+- Invent named clients.
+- Invent project photos or case studies.
+- Invent years of experience.
+- Invent service areas.
+- Invent prices or discounts.
+- Invent free quote guarantees.
+- Invent warranty periods.
+- Invent accreditation or insurance.
+- Invent team sizes.
+- Claim "number one", "best in the UK", or similar unsupported superlatives.
+- Publish competitor phone numbers, emails, address, or social links.
+- Use fake urgency or fake availability.
+
+The A1 reference demonstrates useful information architecture:
+- Domestic and commercial tiling.
+- Commercial wall and floor work.
+- Kitchen and bathroom tiling.
+- Wet rooms.
+- New build and refurbishment projects.
+- Large tiling projects.
+- Floor preparation and screeding as possible related services.
+- Why choose the company.
+- Process and customer reassurance.
+- Project/gallery content.
+- FAQs and contact / quote journey.
+Use the breadth as inspiration, but adapt all copy and service availability to
+the owner's actual business.
+
+================================================================================
+21. LEGAL AND PRIVACY PAGES
+================================================================================
+
+Create Privacy Policy and Terms pages with clear, editable placeholder content.
+Do not pretend that legal text has been reviewed by a solicitor. Avoid claiming
+specific data retention, cookies, payment processing, or third-party systems
+unless actually used. Explain accurately what the frontend form does (e.g.
+mailto handoff) and what information is handled by the website itself.
+The owner must review and approve legal content before publication.
+
+If analytics, cookies, maps, embedded videos, or external tracking are not
+implemented, do not add consent banners or claims about them unnecessarily.
+If such features are added later, update the privacy and cookie disclosures.
+
+================================================================================
+22. FINAL IMPLEMENTATION AND HANDOVER CHECKLIST
+================================================================================
+
+Before marking the project complete:
+
+[ ] Read all of build.txt.
+[ ] Read track.txt.
+[ ] Inspect existing project files and package.json.
+[ ] Do not run package installation commands.
+[ ] Preserve package-lock.json.
+[ ] Implement all routes.
+[ ] Implement responsive header and SVG navigation icons.
+[ ] Implement service dropdown.
+[ ] Implement all required service pages with distinct content.
+[ ] Implement About page.
+[ ] Implement Projects / gallery page and editable project structure.
+[ ] Use colour placeholders only; no external/competitor photos.
+[ ] Implement Process page.
+[ ] Implement FAQ page and accessible accordions.
+[ ] Implement Contact / Quote page and honest mailto handoff.
+[ ] Implement full footer.
+[ ] Implement five-item mobile glass dock in exact order:
+    Get a Quote | Email | Home | Tiling Services | WhatsApp.
+[ ] Ensure Home is the central third item.
+[ ] Implement all icons as SVG.
+[ ] Ensure navigation icons are SVG.
+[ ] Use orange + charcoal + warm-white design tokens.
+[ ] Implement glassmorphism with fallback.
+[ ] Implement responsive layouts at required widths.
+[ ] Implement page-specific SEO metadata.
+[ ] Implement 404 route.
+[ ] Check all links and buttons.
+[ ] Check keyboard navigation and focus states.
+[ ] Check reduced-motion support.
+[ ] Check form validation and mailto handoff.
+[ ] Check there are no fake reviews, credentials, contact details, or project
+    claims.
+[ ] Check no references to A1 Tiling Ltd appear in public-facing copy.
+[ ] Check no references to football club content appear in public-facing copy.
+[ ] Check no npm install or package installation was run.
+[ ] Check no node_modules folder was created or modified by the coding AI.
+[ ] Check browser console for errors.
+[ ] Update track.txt accurately.
+[ ] Provide the owner with a concise handover listing completed work, any
+    remaining owner inputs, and any known limitations.
+
+FINAL OWNER INPUTS REQUIRED BEFORE LAUNCH
+- Final company name.
+- Final logo.
+- Confirmed email address.
+- Confirmed telephone number.
+- Confirmed WhatsApp number (if offered).
+- Confirmed business address (if to be published).
+- Confirmed service areas.
+- Confirmed list of services actually offered.
+- Owner-supplied project photographs and permission to publish them.
+- Verified project descriptions and locations.
+- Verified testimonials and permissions, if used.
+- Verified qualifications, memberships, insurance, warranties, or accreditations
+  only if the owner wishes to publish them.
+- Real social-media profile URLs.
+- Final domain name.
+- Owner review of Privacy and Terms pages.
+
+END OF MASTER SPECIFICATION
