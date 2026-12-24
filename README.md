@@ -1,4 +1,4 @@
-# Tiling
+﻿# Tiling
 
 <p align="center">
   <img src="public/images/tiling-logo.png" alt="Tiling logo" width="180" />
@@ -29,7 +29,7 @@
 
 ## Technology
 
-React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · History API router · CSS custom properties · inline SVG · static assets
+React 19 Â· TypeScript 6 Â· Vite 8 Â· ESLint 10 Â· TypeScript ESLint Â· History API router Â· CSS custom properties Â· inline SVG Â· static assets
 
 ## Brand and assets
 
@@ -57,7 +57,7 @@ React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · History 
 
 ## Social media
 
-- TikTok: [https://www.tiktok.com/@V64digital](https://www.tiktok.com/@V64digital)
+- TikTok: [https://www.tiktok.com/@v64digital0](https://www.tiktok.com/@v64digital0)
 - Facebook: [https://www.facebook.com/V64digital](https://www.facebook.com/V64digital)
 - YouTube: [https://www.youtube.com/@V64digital](https://www.youtube.com/@V64digital)
 - GitHub: [https://github.com/V64digital](https://github.com/V64digital)
@@ -100,3 +100,4 @@ You run npm yourself; no packages were installed or npm scripts were run to crea
 ## Deploy
 
 Build with `npm run build`. Upload `dist/`. For static hosting, rewrite all routes to `/index.html`. Review privacy and terms templates before publication.
+

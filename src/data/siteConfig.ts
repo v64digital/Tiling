@@ -1,6 +1,6 @@
+﻿
 
-
-const v64 = 'https://www.tiktok.com/@V64digital';
+const v64 = 'https://www.tiktok.com/@v64digital0';
 
 export const developerConfig = {
   name: 'V64 Digital',
@@ -26,7 +26,7 @@ export const siteConfig = {
   serviceAreas: [] as string[],
 
   social: {
-    tiktok: 'https://www.tiktok.com/@V64digital',
+    tiktok: 'https://www.tiktok.com/@v64digital0',
     facebook: 'https://www.facebook.com/V64digital',
     youtube: 'https://www.youtube.com/@V64digital',
     instagram: v64,
@@ -82,3 +82,4 @@ export function getWhatsAppHref(text?: string): string | null {
   const params = text ? `?text=${encodeURIComponent(text)}` : '';
   return `https://wa.me/${digits}${params}`;
 }
+
